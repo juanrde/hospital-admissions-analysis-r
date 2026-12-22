@@ -2,7 +2,7 @@
 
 Analysis in R of 2,700+ hospital stays: data cleaning, clinical outcomes, length of stay, cost concentration and margin by payer, ending with business recommendations.
 
-**[📄 Read the full report](https://juanmariarodriguez2-png.github.io/hospital-admissions-analysis-r/)** · [R Markdown source](hospital_analysis.Rmd)
+**[📄 Read the full report](https://juanrde.github.io/hospital-admissions-analysis-r/)** · [R Markdown source](hospital_analysis.Rmd)
 
 ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
 ![dplyr](https://img.shields.io/badge/dplyr-tidyverse-1A162D?style=flat)
